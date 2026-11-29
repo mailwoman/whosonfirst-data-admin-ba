@@ -9,6 +9,18 @@
     "geom:bbox":"18.07831,44.41686,18.07831,44.41686",
     "geom:latitude":44.41686,
     "geom:longitude":18.07831,
+    "gn:asciiname":"Pejnovici",
+    "gn:country_code":"BA",
+    "gn:dem":276,
+    "gn:elevation":276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11749139,
+    "gn:latitude":44.41686,
+    "gn:longitude":18.07831,
+    "gn:modification_date":"2017-11-02",
+    "gn:name":"Pejnovi\u0107i",
+    "gn:timezone":"Europe/Sarajevo",
     "iso:country":"BA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759299 (Zepce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11749139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11749139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011336,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932356,
     "wof:name":"Pejnovi\u0107i",
     "wof:parent_id":1108759299,
     "wof:placetype":"locality",

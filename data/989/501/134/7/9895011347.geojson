@@ -9,6 +9,20 @@
     "geom:bbox":"17.58079,43.38601,17.58079,43.38601",
     "geom:latitude":43.38601,
     "geom:longitude":17.58079,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3343736",
+    "gn:asciiname":"Puringaj",
+    "gn:country_code":"BA",
+    "gn:dem":301,
+    "gn:elevation":290,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13665004,
+    "gn:latitude":43.38601,
+    "gn:longitude":17.58079,
+    "gn:modification_date":"2026-06-26",
+    "gn:name":"Puringaj",
+    "gn:timezone":"Europe/Sarajevo",
     "iso:country":"BA",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759231 (Siroki Brijeg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13665004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13665004"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +74,7 @@
         }
     ],
     "wof:id":9895011347,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932356,
     "wof:name":"Puringaj",
     "wof:parent_id":1108759231,
     "wof:placetype":"locality",

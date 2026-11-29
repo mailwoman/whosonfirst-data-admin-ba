@@ -9,7 +9,20 @@
     "geom:bbox":"18.14148,43.78079,18.14148,43.78079",
     "geom:latitude":43.78079,
     "geom:longitude":18.14148,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3343737",
+    "gn:asciiname":"Lihovici",
+    "gn:country_code":"BA",
+    "gn:dem":708,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580411,
+    "gn:latitude":43.78079,
+    "gn:longitude":18.14148,
+    "gn:modification_date":"2026-02-02",
+    "gn:name":"Lihovici",
     "gn:population":103,
+    "gn:timezone":"Europe/Sarajevo",
     "iso:country":"BA",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759101 (Hadzici), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580411"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895011344,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932356,
     "wof:name":"Lihovici",
     "wof:parent_id":1108759101,
     "wof:placetype":"locality",
