@@ -9,6 +9,19 @@
     "geom:bbox":"18.19268,43.83273,18.19268,43.83273",
     "geom:latitude":43.83273,
     "geom:longitude":18.19268,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3343737",
+    "gn:asciiname":"Kucice",
+    "gn:country_code":"BA",
+    "gn:dem":598,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13580410,
+    "gn:latitude":43.83273,
+    "gn:longitude":18.19268,
+    "gn:modification_date":"2026-02-02",
+    "gn:name":"Kucice",
+    "gn:timezone":"Europe/Sarajevo",
     "iso:country":"BA",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759101 (Hadzici), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13580410: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13580410"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011343,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932356,
     "wof:name":"Kucice",
     "wof:parent_id":1108759101,
     "wof:placetype":"locality",

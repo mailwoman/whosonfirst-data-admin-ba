@@ -9,6 +9,18 @@
     "geom:bbox":"17.878,44.98856,17.878,44.98856",
     "geom:latitude":44.98856,
     "geom:longitude":17.878,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Svilengrad",
+    "gn:country_code":"BA",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12719216,
+    "gn:latitude":44.98856,
+    "gn:longitude":17.878,
+    "gn:modification_date":"2024-01-25",
+    "gn:name":"Svilengrad",
+    "gn:timezone":"Europe/Sarajevo",
     "iso:country":"BA",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759051 (Derventa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719216: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719216"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011341,
-    "wof:lastmodified":1795735184,
+    "wof:lastmodified":1795932356,
     "wof:name":"Svilengrad",
     "wof:parent_id":1108759051,
     "wof:placetype":"locality",
